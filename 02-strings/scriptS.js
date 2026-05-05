@@ -1,10 +1,14 @@
 // 1. Dichiarazione di variabili
 // Crea una variabile chiamata name e assegnale il tuo nome.
+name= "Elena";
 // Stampa il valore di nome nella console.
+console.log(name);
 
 // 2. Tipi primitivi
 // Crea tre variabili chiamate number, text e bool e assegna rispettivamente
 // un numero, una stringa e un valore booleano.
+number = 3;
+text = "Hello";
 // Stampa tutti i valori nella console.
 
 // 3. Sostituisci null nelle righe sottostanti utilizzando operazioni con le stringhe
